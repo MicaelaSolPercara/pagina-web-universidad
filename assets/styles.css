@@ -1,0 +1,19 @@
+/* assets/styles.css */
+
+/* Overlay del hero (la imagen tiene un filtro encima) */
+.hero-overlay {
+  background: linear-gradient(90deg, rgba(0, 51, 102, 0.78) 0%, rgba(0, 0, 0, 0.35) 70%);
+}
+
+/* Animación sutil de levantar tarjetas */
+.hover-lift {
+  transition: transform 200ms ease, box-shadow 200ms ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.12);
+}
+
+
+#medicina { font-family: 'Public Sans', sans-serif; }
